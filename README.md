@@ -53,6 +53,14 @@ real authentication flow then. This project does not use Firebase.
 
 See `docs/UI_UX_AUDIT.md`, `docs/REDESIGN_PLAN.md`, and
 `docs/DESIGN_SYSTEM.md` for the screen audit, navigation rationale, and design
-tokens. The experiment PDFs and standalone visual reference named in the
-request were not accessible in the workspace, so their exact requirements are
-called out for later source verification.
+tokens. Five experiment folders contain Flutter/Dart source snapshots, structured lab reports, and output capture notes. See `docs/REFERENCE_COMPARISON.md` for the complete uploaded reference archive analysis. Screenshots are marked pending where valid app captures were unavailable; no reference image is presented as DNBS output.
+
+## MAD experiment records
+
+- [Experiment 1: Login and Landing Page](EXP%201%20-%20Login%20and%20Landing%20Page/README.md)
+- [Experiment 2: Layout Managers and Event Listeners](EXP%202%20-%20Layout%20Managers%20and%20Event%20Listeners/README.md)
+- [Experiment 3: Database Application](EXP%203%20-%20Database%20Application/README.md)
+- [Experiment 4: Notification Manager](EXP%204%20-%20Notification%20Manager/README.md)
+- [Experiment 5: Multithreading Using Dart Isolates](EXP%205%20-%20Multithreading%20Using%20Dart%20Isolates/README.md)
+
+Each folder contains a README, focused `Source Code/` copies, an `Output/` capture status, and matching DOCX/PDF documentation.
